@@ -5,10 +5,10 @@ Team Members: Karan Modi, Maxwell Noffsinger, Samuel Taiwo, Jessica Kamienski
 
 
 February 4th
-Lead:
-QA:
-Scribe:
-No Role:
+Lead: Jessica Kamienski 
+QA: Samuel Taiwo
+Scribe: Maxwell Noffsinger
+No Role: Karan Modi
 
 Tasks for the day:
 
@@ -19,10 +19,10 @@ Tasks for Tomorrow:
 Set Backs:
 
 February 5th
-Lead:
-QA:
-Scribe:
-No Role:
+Lead: Maxwell Noffsinger
+QA: Karan Modi
+Scribe: Samuel Taiwo
+No Role: Jessica Kamienski
 
 Tasks for the day:
 
@@ -33,18 +33,34 @@ Tasks for Tomorrow:
 Set Backs:
 
 February 6th
-Lead:
-QA:
-Scribe:
-No Role:
+Lead: Samuel Taiwo
+QA: Karan Modi
+Scribe: Jessica Kamienski
+No Role: Maxwell Noffsinger
 
 Tasks for the day:
-
-Set Backs:
 
 Accomplishments:
 
 Tasks for Tomorrow:
+
+Set Backs:
+
+
+February 9th
+Lead: Maxwell Noffsinger
+QA: Samuel Noffsinger
+Scribe: Karan Modi
+No Role: Jessica Kamienski
+
+Tasks for the day:
+
+Accomplishments:
+
+Tasks for Tomorrow:
+
+Set Backs:
+
 
 
 

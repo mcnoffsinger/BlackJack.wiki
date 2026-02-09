@@ -1,66 +1,144 @@
-Welcome to the BlackJack wiki!
+
+🃏 BlackJack Project Wiki
+
+Welcome to the BlackJack Project Wiki!
+This page documents our team, roles, and daily progress throughout the development of our BlackJack game.
+
+👥 Team Information
 
 Team Name: Black Jack
-Team Members: Karan Modi, Maxwell Noffsinger, Samuel Taiwo, Jessica Kamienski
 
+Team Members:
 
-February 4th
-Lead: Jessica Kamienski 
+Karan Modi
+
+Maxwell Noffsinger
+
+Samuel Taiwo
+
+Jessica Kamienski
+
+📅 Daily Logs
+February 4
+
+Roles
+
+Lead: Jessica Kamienski
+
 QA: Samuel Taiwo
+
 Scribe: Maxwell Noffsinger
-No Role: Karan Modi
 
-Tasks for the day:
+No Assigned Role: Karan Modi
 
-Accomplishments:
+Tasks for the Day
 
-Tasks for Tomorrow:
+Project kickoff
 
-Set Backs:
+Design the game specification
 
-February 5th
+Prepare for development
+
+Accomplishments
+
+Completed the game specification
+
+Created the project repository
+
+Tasks for Tomorrow
+
+Begin programming the BlackJack game
+
+Setbacks
+
+None
+
+February 5
+
+Roles
+
 Lead: Maxwell Noffsinger
+
 QA: Karan Modi
+
 Scribe: Samuel Taiwo
-No Role: Jessica Kamienski
 
-Tasks for the day:
+No Assigned Role: Jessica Kamienski
 
-Accomplishments:
+Tasks for the Day
 
-Tasks for Tomorrow:
+Begin programming the BlackJack game
 
-Set Backs:
+Accomplishments
 
-February 6th
+Completed the basic game logic
+
+Finalized core BlackJack gameplay design
+
+Tasks for Tomorrow
+
+Integrate Pygame
+
+Begin UI development
+
+Setbacks
+
+Issues installing and running game.py
+
+Required use of personal laptops and alternative resources
+
+February 6
+
+Roles
+
 Lead: Samuel Taiwo
+
 QA: Karan Modi
+
 Scribe: Jessica Kamienski
-No Role: Maxwell Noffsinger
 
-Tasks for the day:
+No Assigned Role: Maxwell Noffsinger
 
-Accomplishments:
+Tasks for the Day
 
-Tasks for Tomorrow:
+(To be updated)
 
-Set Backs:
+Accomplishments
 
+(To be updated)
 
-February 9th
+Tasks for Tomorrow
+
+(To be updated)
+
+Setbacks
+
+(To be updated)
+
+February 9
+
+Roles
+
 Lead: Maxwell Noffsinger
-QA: Samuel Noffsinger
+
+QA: Samuel Taiwo
+
 Scribe: Karan Modi
-No Role: Jessica Kamienski
 
-Tasks for the day:
+No Assigned Role: Jessica Kamienski
 
-Accomplishments:
+Tasks for the Day
 
-Tasks for Tomorrow:
+(To be updated)
 
-Set Backs:
+Accomplishments
 
+(To be updated)
 
+Tasks for Tomorrow
 
+(To be updated)
 
+Setbacks
+
+(To be updated)

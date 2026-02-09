@@ -1,61 +1,60 @@
-
 🃏 BlackJack Project Wiki
 
-Welcome to the BlackJack Project Wiki!
-This page documents our team, roles, and daily progress throughout the development of our BlackJack game.
+Welcome to the BlackJack Project Wiki.
+This page documents our team, roles, and daily progress for the BlackJack game.
 
-👥 Team Information
+👥Team Information
 
 Team Name: Black Jack
 
 Team Members:
 
-Karan Modi
+* Karan Modi
 
-Maxwell Noffsinger
+* Maxwell Noffsinger
 
-Samuel Taiwo
+* Samuel Taiwo
 
-Jessica Kamienski
+* Jessica Kamienski
 
-📅 Daily Logs
+Daily Logs
 February 4
 
-Roles
+Roles:
 
-Lead: Jessica Kamienski
+* Lead: Jessica Kamienski
 
-QA: Samuel Taiwo
+* QA: Samuel Taiwo
 
-Scribe: Maxwell Noffsinger
+* Scribe: Maxwell Noffsinger
 
-No Assigned Role: Karan Modi
+* No Role: Karan Modi
 
-Tasks for the Day
+Tasks for the Day:
 
-Project kickoff
+* Kickoff meeting
 
-Design the game specification
+* Design the game specification
 
-Prepare for development
+* Prepare for the project
 
-Accomplishments
+Accomplishments:
 
-Completed the game specification
+Finished the game specification
 
 Created the project repository
 
-Tasks for Tomorrow
+Tasks for Tomorrow:
 
 Begin programming the BlackJack game
 
-Setbacks
+Setbacks:
 
 None
 
 February 5
 
-Roles
+Roles:
 
 Lead: Maxwell Noffsinger
 
@@ -63,33 +62,33 @@ QA: Karan Modi
 
 Scribe: Samuel Taiwo
 
-No Assigned Role: Jessica Kamienski
+No Role: Jessica Kamienski
 
-Tasks for the Day
+Tasks for the Day:
 
 Begin programming the BlackJack game
 
-Accomplishments
+Accomplishments:
 
 Completed the basic game logic
 
-Finalized core BlackJack gameplay design
+Finished the core BlackJack game design
 
-Tasks for Tomorrow
+Tasks for Tomorrow:
 
-Integrate Pygame
+Add Pygame
 
 Begin UI development
 
-Setbacks
+Setbacks:
 
 Issues installing and running game.py
 
-Required use of personal laptops and alternative resources
+Had to use personal laptops and external resources
 
 February 6
 
-Roles
+Roles:
 
 Lead: Samuel Taiwo
 
@@ -97,27 +96,27 @@ QA: Karan Modi
 
 Scribe: Jessica Kamienski
 
-No Assigned Role: Maxwell Noffsinger
+No Role: Maxwell Noffsinger
 
-Tasks for the Day
+Tasks for the Day:
 
-(To be updated)
+To be determined
 
-Accomplishments
+Accomplishments:
 
-(To be updated)
+To be determined
 
-Tasks for Tomorrow
+Tasks for Tomorrow:
 
-(To be updated)
+To be determined
 
-Setbacks
+Setbacks:
 
-(To be updated)
+None reported
 
 February 9
 
-Roles
+Roles:
 
 Lead: Maxwell Noffsinger
 
@@ -125,20 +124,20 @@ QA: Samuel Taiwo
 
 Scribe: Karan Modi
 
-No Assigned Role: Jessica Kamienski
+No Role: Jessica Kamienski
 
-Tasks for the Day
+Tasks for the Day:
 
-(To be updated)
+To be determined
 
-Accomplishments
+Accomplishments:
 
-(To be updated)
+To be determined
 
-Tasks for Tomorrow
+Tasks for Tomorrow:
 
-(To be updated)
+To be determined
 
-Setbacks
+Setbacks:
 
-(To be updated)
+None reported

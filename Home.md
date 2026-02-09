@@ -17,7 +17,7 @@ Team Members:
 
 * Jessica Kamienski
 
-Daily Logs
+📅 Daily Logs
 February 4
 
 Roles:
@@ -40,99 +40,99 @@ Tasks for the Day:
 
 Accomplishments:
 
-Finished the game specification
+* Finished the game specification
 
-Created the project repository
+* Created the project repository
 
 Tasks for Tomorrow:
 
-Begin programming the BlackJack game
+* Begin programming the BlackJack game
 
 Setbacks:
 
-None
+* None
 
 February 5
 
 Roles:
 
-Lead: Maxwell Noffsinger
+* Lead: Maxwell Noffsinger
 
-QA: Karan Modi
+* QA: Karan Modi
 
-Scribe: Samuel Taiwo
+* Scribe: Samuel Taiwo
 
-No Role: Jessica Kamienski
+* No Role: Jessica Kamienski
 
 Tasks for the Day:
 
-Begin programming the BlackJack game
+* Begin programming the BlackJack game
 
 Accomplishments:
 
-Completed the basic game logic
+* Completed the basic game logic
 
-Finished the core BlackJack game design
+* Finished the core BlackJack game design
 
 Tasks for Tomorrow:
 
-Add Pygame
+* Add Pygame
 
-Begin UI development
+* Begin UI development
 
 Setbacks:
 
-Issues installing and running game.py
+* Issues installing and running game.py
 
-Had to use personal laptops and external resources
+* Had to use personal laptops and external resources
 
 February 6
 
 Roles:
 
-Lead: Samuel Taiwo
+* Lead: Samuel Taiwo
 
-QA: Karan Modi
+* QA: Karan Modi
 
-Scribe: Jessica Kamienski
+* Scribe: Jessica Kamienski
 
-No Role: Maxwell Noffsinger
+* No Role: Maxwell Noffsinger
 
 Tasks for the Day:
 
-To be determined
+* To be determined
 
 Accomplishments:
 
-To be determined
+* To be determined
 
 Tasks for Tomorrow:
 
-To be determined
+* To be determined
 
 Setbacks:
 
-None reported
+* None reported
 
 February 9
 
 Roles:
 
-Lead: Maxwell Noffsinger
+* Lead: Maxwell Noffsinger
 
-QA: Samuel Taiwo
+* QA: Samuel Taiwo
 
-Scribe: Karan Modi
+* Scribe: Karan Modi
 
-No Role: Jessica Kamienski
+* No Role: Jessica Kamienski
 
 Tasks for the Day:
 
-To be determined
+* To be determined
 
 Accomplishments:
 
-To be determined
+* To be determined
 
 Tasks for Tomorrow:
 

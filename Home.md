@@ -16,6 +16,8 @@ Accomplishments:
 
 Tasks for Tomorrow:
 
+Set Backs:
+
 February 5th
 Lead:
 QA:
@@ -28,6 +30,7 @@ Accomplishments:
 
 Tasks for Tomorrow:
 
+Set Backs:
 
 February 6th
 Lead:
@@ -36,6 +39,8 @@ Scribe:
 No Role:
 
 Tasks for the day:
+
+Set Backs:
 
 Accomplishments:
 

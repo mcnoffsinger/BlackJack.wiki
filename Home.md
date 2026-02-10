@@ -100,15 +100,17 @@ Roles:
 
 Tasks for the Day:
 
-* To be determined
+* Implement Py Game
+* Finish Logic
 
 Accomplishments:
 
-* To be determined
+* Finished basic game logic
+* Implemented Py Game
 
 Tasks for Tomorrow:
 
-* To be determined
+* Get ready to de bug and finish all files
 
 Setbacks:
 
@@ -128,16 +130,16 @@ Roles:
 
 Tasks for the Day:
 
-* To be determined
+* Debug and finish files
 
 Accomplishments:
 
-* To be determined
+* Finished all files
 
 Tasks for Tomorrow:
 
-To be determined
+* None
 
 Setbacks:
 
-None reported
+* None reported
